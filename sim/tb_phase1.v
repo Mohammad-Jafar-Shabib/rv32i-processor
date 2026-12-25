@@ -3,7 +3,7 @@
 // Verifies the Phase 1 skeleton: synchronous reset drives PC to 0, and the
 // PC then advances sequentially (0, 4, 8, ...). Run with Icarus Verilog:
 //
-//     iverilog -o tb_phase1 sim/tb_phase1.v sim/top.v && vvp tb_phase1
+//     iverilog -g2005 -s tb_phase1 -o tb_phase1.vvp sim/*.v && vvp tb_phase1.vvp
 //
 // Expected final line: "PHASE1 SMOKE TEST: ALL TESTS PASSED"
 
